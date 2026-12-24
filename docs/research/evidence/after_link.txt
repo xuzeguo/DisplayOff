@@ -1,0 +1,18 @@
+      "HPD_StateDescription" = "High"
+      "ProductName" = "LS27B61x"
+      "LinkRateDescription" = "8.1 Gbps (HBR3)"
+      "Metadata" = {"ProductID"=29161,"BranchDeviceID"="pHDMIg","Year of Manufacture"=2024,"SerialNumber"=REDACTED-SERIAL-DISP2,"EDID"=<REDACTED>,"ProductName"="LS27B61x","Week of Manufacture"=43,"BranchDeviceOUI"=<0010fa>,"DFP Type"=3,"DFP Type Description"="HDMI","ManufacturerName"="SAM"}
+      "Active" = Yes
+      "LaneCount" = 4
+      "HPD_StateDescription" = "High"
+      "ProductName" = "DELL D2720DS"
+      "LinkRateDescription" = "5.4 Gbps (HBR2)"
+      "Metadata" = {"ProductID"=16813,"BranchDeviceID"="cHDMIb","Year of Manufacture"=2021,"SerialNumber"=REDACTED-SERIAL-DISP3,"EDID"=<REDACTED>,"ProductName"="DELL D2720DS","Week of Manufacture"=10,"BranchDeviceOUI"=<0010fa>,"DFP Type"=3,"DFP Type Description"="HDMI","ManufacturerName"="DEL"}
+      "Active" = Yes
+      "LaneCount" = 2
+      "HPD_StateDescription" = "High"
+      "ProductName" = "DELL S2722DC"
+      "LinkRateDescription" = "5.4 Gbps (HBR2)"
+      "Metadata" = {"ProductID"=41427,"Year of Manufacture"=2021,"SerialNumber"=REDACTED-SERIAL-DISP1,"EDID"=<REDACTED>,"SinkDeviceID"="Dp1.2","ProductName"="DELL S2722DC","Week of Manufacture"=34,"SinkDeviceOUI"=<00e04c>,"DFP Type"=0,"DFP Type Description"="DP","ManufacturerName"="DEL"}
+      "Active" = Yes
+      "LaneCount" = 1

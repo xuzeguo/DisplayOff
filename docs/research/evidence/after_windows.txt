@@ -1,0 +1,23 @@
+Docker Desktop | Containers - Docker Desktop | x=637.0 y=564.0 w=1286.0 h=876.0
+Google Chrome | 关闭显示器息屏方案 | x=703.0 y=112.0 w=1571.0 h=1164.0
+<App> | <source-file> — <project> | x=113.0 y=-1355.0 w=2446.0 h=1336.0
+<App> | <service-file> — <project> | x=0.0 y=-1415.0 w=2505.0 h=1415.0
+MiniMax Code | MiniMax Code | x=45.0 y=35.0 w=1206.0 h=1303.0
+Window Server | Menubar | x=0.0 y=-1440.0 w=2560.0 h=24.0
+Window Server | Menubar | x=0.0 y=0.0 w=2560.0 h=24.0
+Window Server | Menubar | x=2560.0 y=-1370.0 w=1440.0 h=24.0
+WorkBuddy | WorkBuddy | x=731.0 y=289.0 w=1440.0 h=1050.0
+iKuuuVPN |  | x=2107.0 y=-1440.0 w=79.0 h=24.0
+iKuuuVPN |  | x=3547.0 y=-1370.0 w=79.0 h=24.0
+iKuuuVPN | Item-0 | x=2107.0 y=0.0 w=79.0 h=24.0
+iKuuuVPN | iKuuuVPN | x=1586.0 y=258.0 w=750.0 h=600.0
+微信 | 微信 (窗口) | x=2560.0 y=-1341.0 w=1440.0 h=2376.0
+微信 | 微信 | x=1331.0 y=426.0 w=1077.0 h=927.0
+控制中心 |  | x=2401.0 y=-1440.0 w=159.0 h=24.0
+控制中心 |  | x=3841.0 y=-1370.0 w=159.0 h=24.0
+控制中心 | Clock | x=2401.0 y=0.0 w=159.0 h=24.0
+搜狗输入法 |  | x=1632.0 y=-1440.0 w=83.0 h=24.0
+搜狗输入法 |  | x=3072.0 y=-1370.0 w=83.0 h=24.0
+搜狗输入法 | Item-0 | x=1632.0 y=0.0 w=83.0 h=24.0
+程序坞 | Dock | x=0.0 y=0.0 w=2560.0 h=1440.0
+访达 | ⁨文稿⁩ — 本地 | x=488.0 y=516.0 w=1013.0 h=710.0

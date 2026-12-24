@@ -1,0 +1,918 @@
+{
+    DisplayAnyUserSets =     {
+        Configs =         (
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 2560;
+                            OriginY = "-1370";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 270;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = "-1440";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 180;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 1440;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 270;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 90;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000104";
+                        UnmirrorInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 270;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = "-2560";
+                            OriginY = 157;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000105";
+                        UnmirrorInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 2560;
+                            OriginY = "-782";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 90;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            }
+        );
+        Underscan =         {
+            "00000000-0000-0000-0000-000000000103" = 1;
+            "00000000-0000-0000-0000-000000000104" = 1;
+            "00000000-0000-0000-0000-000000000102" = 1;
+            "00000000-0000-0000-0000-000000000105" = 1;
+            "00000000-0000-0000-0000-000000000101" = 1;
+        };
+        Version = 2;
+    };
+    DisplaySets =     {
+        Configs =         (
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 4000;
+                            OriginY = "-445";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 270;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 2560;
+                            OriginY = "-445";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 90;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 1440;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 270;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 90;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 2560;
+                            OriginY = "-445";
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000105";
+                        UnmirrorInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000104";
+                        UnmirrorInfo =                         {
+                            Depth = 4;
+                            High = 1080;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 1920;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000102";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 0;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 1;
+                DefaultConfigVersion = 1;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            },
+                        {
+                ConfigVersion = 0;
+                DisplayConfig =                 (
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 90;
+                        UUID = "00000000-0000-0000-0000-000000000103";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 60;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    },
+                                        {
+                        CurrentInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = "-2560";
+                            OriginY = 157;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                        Rotation = 0;
+                        UUID = "00000000-0000-0000-0000-000000000101";
+                        UnmirrorInfo =                         {
+                            Depth = 8;
+                            High = 1440;
+                            Hz = 75;
+                            IsLink = 0;
+                            IsVRR = 0;
+                            OriginX = 0;
+                            OriginY = 0;
+                            Scale = 1;
+                            Wide = 2560;
+                        };
+                    }
+                );
+            }
+        );
+        Underscan =         {
+            "00000000-0000-0000-0000-000000000103" = 1;
+            "00000000-0000-0000-0000-000000000104" = 1;
+            "00000000-0000-0000-0000-000000000102" = 1;
+            "00000000-0000-0000-0000-000000000105" = 1;
+            "00000000-0000-0000-0000-000000000101" = 1;
+        };
+        Version = 2;
+    };
+    "DisplayUUIDMappings_v3" =     {
+        UUIDEntryMap =         {
+            "03EC2C56-63E7-F441" =             (
+                                (
+                    "0F93-5A69417CA049",
+                    "00000000-0000-0000-0000-000000000104",
+                    3
+                )
+            );
+            "0B7E3624-9C68-998E" =             (
+                                (
+                    "2C0E-C1C5D056E2C4",
+                    "00000000-0000-0000-0000-000000000101",
+                    3
+                )
+            );
+            "16AB66A8-AF0E-0964" =             (
+                                (
+                    "0F93-5A69417CA049",
+                    "00000000-0000-0000-0000-000000000103",
+                    3
+                )
+            );
+            "664C0FE0-68A1-4F21" =             (
+                                (
+                    "2C0E-C1C5D056E2C4",
+                    "00000000-0000-0000-0000-000000000106",
+                    3
+                )
+            );
+            "6E6D8C9E-FFF9-C247" =             (
+                                (
+                    "0F93-5A69417CA049",
+                    "00000000-0000-0000-0000-000000000107",
+                    3
+                )
+            );
+            "9B603E2E-98E1-E840" =             (
+                                (
+                    "0F93-5A69417CA049",
+                    "00000000-0000-0000-0000-000000000105",
+                    3
+                )
+            );
+            "D763810E-E4F6-287D" =             (
+                                (
+                    "9CA9-88ECEEBF0D7D",
+                    "00000000-0000-0000-0000-000000000102",
+                    3
+                )
+            );
+        };
+        UsedUUIDs =         (
+            "00000000-0000-0000-0000-000000000102",
+            "00000000-0000-0000-0000-000000000103",
+            "00000000-0000-0000-0000-000000000105",
+            "00000000-0000-0000-0000-000000000104",
+            "00000000-0000-0000-0000-000000000101",
+            "00000000-0000-0000-0000-000000000107",
+            "00000000-0000-0000-0000-000000000106"
+        );
+        Version = 3;
+    };
+}

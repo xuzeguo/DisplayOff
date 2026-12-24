@@ -1,0 +1,81 @@
+sleep_detected=0  sleep_at=  wake_at=
+==== 链路 diff（基线 vs 唤醒后）====
+链路完全一致（HPD/Lane/速率/Active 无变化）
+==== 显示拓扑 diff ====
+172,203d171
+<                         };
+<                     }
+<                 );
+<             },
+<                         {
+<                 ConfigVersion = 1;
+<                 DefaultConfigVersion = 1;
+<                 DisplayConfig =                 (
+<                                         {
+<                         CurrentInfo =                         {
+<                             Depth = 4;
+<                             High = 1080;
+<                             Hz = 60;
+<                             IsLink = 0;
+<                             IsVRR = 0;
+<                             OriginX = 0;
+<                             OriginY = 0;
+<                             Scale = 1;
+<                             Wide = 1920;
+<                         };
+<                         Rotation = 0;
+<                         UUID = "00000000-0000-0000-0000-000000000104";
+<                         UnmirrorInfo =                         {
+<                             Depth = 4;
+<                             High = 1080;
+<                             Hz = 60;
+<                             IsLink = 0;
+<                             IsVRR = 0;
+<                             OriginX = 0;
+<                             OriginY = 0;
+<                             Scale = 1;
+<                             Wide = 1920;
+260a229,247
+>                         };
+>                     }
+>                 );
+>             },
+>                         {
+>                 ConfigVersion = 1;
+>                 DefaultConfigVersion = 1;
+>                 DisplayConfig =                 (
+>                                         {
+>                         CurrentInfo =                         {
+>                             Depth = 4;
+>                             High = 1080;
+>                             Hz = 60;
+>                             IsLink = 0;
+>                             IsVRR = 0;
+>                             OriginX = 0;
+>                             OriginY = 0;
+>                             Scale = 1;
+>                             Wide = 1920;
+261a249,261
+>                         Rotation = 0;
+>                         UUID = "00000000-0000-0000-0000-000000000104";
+>                         UnmirrorInfo =                         {
+>                             Depth = 4;
+>                             High = 1080;
+>                             Hz = 60;
+>                             IsLink = 0;
+>                             IsVRR = 0;
+>                             OriginX = 0;
+>                             OriginY = 0;
+>                             Scale = 1;
+>                             Wide = 1920;
+>                         };
+==== 显示器识别 diff ====
+显示器识别完全一致（无重新枚举）
+==== 窗口坐标 diff ====
+3c3
+< <App> | <source-file> — <project> | x=113.0 y=85.0 w=2446.0 h=1336.0
+---
+> <App> | <source-file> — <project> | x=113.0 y=-1355.0 w=2446.0 h=1336.0
+18a19,20
+> 搜狗输入法 |  | x=1632.0 y=-1440.0 w=83.0 h=24.0
+> 搜狗输入法 |  | x=3072.0 y=-1370.0 w=83.0 h=24.0

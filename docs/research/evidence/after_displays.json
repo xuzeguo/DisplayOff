@@ -1,0 +1,64 @@
+{
+  "SPDisplaysDataType" : [
+    {
+      "_name" : "Apple M4",
+      "spdisplays_mtlgpufamilysupport" : "spdisplays_metal3",
+      "spdisplays_ndrvs" : [
+        {
+          "_name" : "DELL S2722DC",
+          "_spdisplays_display-product-id" : "a1d3",
+          "_spdisplays_display-serial-number" : "00000000",
+          "_spdisplays_display-vendor-id" : "10ac",
+          "_spdisplays_display-week" : "34",
+          "_spdisplays_display-year" : "2021",
+          "_spdisplays_displayID" : "3",
+          "_spdisplays_pixels" : "2560 x 1440",
+          "_spdisplays_resolution" : "2560 x 1440 @ 60.00Hz",
+          "spdisplays_main" : "spdisplays_yes",
+          "spdisplays_mirror" : "spdisplays_off",
+          "spdisplays_online" : "spdisplays_yes",
+          "spdisplays_pixelresolution" : "spdisplays_qhd",
+          "spdisplays_resolution" : "2560 x 1440 @ 60.00Hz",
+          "spdisplays_rotation" : "spdisplays_supported"
+        },
+        {
+          "_name" : "LS27B61x",
+          "_spdisplays_display-product-id" : "71e9",
+          "_spdisplays_display-serial-number" : "00000000",
+          "_spdisplays_display-vendor-id" : "4c2d",
+          "_spdisplays_display-week" : "43",
+          "_spdisplays_display-year" : "2024",
+          "_spdisplays_displayID" : "1",
+          "_spdisplays_pixels" : "1440 x 2560",
+          "_spdisplays_resolution" : "1440 x 2560 @ 75.00Hz",
+          "spdisplays_mirror" : "spdisplays_off",
+          "spdisplays_online" : "spdisplays_yes",
+          "spdisplays_pixelresolution" : "1440 x 2560",
+          "spdisplays_resolution" : "1440 x 2560 @ 75.00Hz",
+          "spdisplays_rotation" : 270
+        },
+        {
+          "_name" : "DELL D2720DS",
+          "_spdisplays_display-product-id" : "41ad",
+          "_spdisplays_display-serial-number" : "00000000",
+          "_spdisplays_display-vendor-id" : "10ac",
+          "_spdisplays_display-week" : "10",
+          "_spdisplays_display-year" : "2021",
+          "_spdisplays_displayID" : "2",
+          "_spdisplays_pixels" : "2560 x 1440",
+          "_spdisplays_resolution" : "2560 x 1440 @ 60.00Hz",
+          "spdisplays_mirror" : "spdisplays_off",
+          "spdisplays_online" : "spdisplays_yes",
+          "spdisplays_pixelresolution" : "spdisplays_qhd",
+          "spdisplays_resolution" : "2560 x 1440 @ 60.00Hz",
+          "spdisplays_rotation" : 180
+        }
+      ],
+      "spdisplays_vendor" : "sppci_vendor_Apple",
+      "sppci_bus" : "spdisplays_builtin",
+      "sppci_cores" : "10",
+      "sppci_device_type" : "spdisplays_gpu",
+      "sppci_model" : "Apple M4"
+    }
+  ]
+}
